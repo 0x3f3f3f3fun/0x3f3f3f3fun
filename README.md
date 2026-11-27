@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Xinqi Lin, a second-year graduate student @[XPixelGroup](https://github.com/XPixelGroup). My main research interests are image restoration and super-resolution.
+I'm Xinqi Lin. TODO...
 
 ## My Projects 🚀
 - [DiffBIR](https://github.com/XPixelGroup/DiffBIR) ![Github stars](https://img.shields.io/github/stars/XPixelGroup/DiffBIR.svg): Image restoration tool based on Stable Diffusion. This is my first work in image restoration. It achieves good results, but it's relatively slow.
